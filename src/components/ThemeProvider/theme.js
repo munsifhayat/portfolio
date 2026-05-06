@@ -2,8 +2,8 @@ import { pxToRem } from 'utils/style';
 
 // Full list of tokens
 const baseTokens = {
-  rgbBlack: '0 0 0',
-  rgbWhite: '255 255 255',
+  rgbBlack: '32 30 30',
+  rgbWhite: '244 242 242',
   bezierFastoutSlowin: 'cubic-bezier(0.4, 0.0, 0.2, 1)',
   durationXS: '200ms',
   durationS: '300ms',
@@ -109,12 +109,12 @@ const tokensMobileSmall = {
 // Tokens that change based on theme
 const dark = {
   themeId: 'dark',
-  rgbBackground: '17 17 17',
-  rgbBackgroundLight: '26 26 26',
-  rgbPrimary: '0 229 255',
-  rgbAccent: '0 229 255',
-  rgbText: '255 255 255',
-  rgbError: '255 55 102',
+  rgbBackground: '44 42 42',
+  rgbBackgroundLight: '62 58 58',
+  rgbPrimary: '220 62 62',
+  rgbAccent: '235 82 82',
+  rgbText: '224 222 222',
+  rgbError: '255 72 110',
   colorTextTitle: 'rgb(var(--rgbText) / 1)',
   colorTextBody: 'rgb(var(--rgbText) / 0.8)',
   colorTextLight: 'rgb(var(--rgbText) / 0.6)',
@@ -122,12 +122,12 @@ const dark = {
 
 const light = {
   themeId: 'light',
-  rgbBackground: '242 242 242',
-  rgbBackgroundLight: '255 255 255',
-  rgbPrimary: '0 0 0',
-  rgbAccent: '0 229 255',
-  rgbText: '0 0 0',
-  rgbError: '255 0 60',
+  rgbBackground: '232 230 230',
+  rgbBackgroundLight: '248 246 246',
+  rgbPrimary: '168 38 38',
+  rgbAccent: '210 58 58',
+  rgbText: '48 46 46',
+  rgbError: '200 32 55',
   colorTextTitle: 'rgb(var(--rgbText) / 1)',
   colorTextBody: 'rgb(var(--rgbText) / 0.8)',
   colorTextLight: 'rgb(var(--rgbText) / 0.6)',

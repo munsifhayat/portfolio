@@ -23,9 +23,9 @@
 }
 
 :root {
-  --rgbBackground: 17 17 17;
-  --rgbText: 255 255 255;
-  --rgbPrimary: 0 229 255;
+  --rgbBackground: 44 42 42;
+  --rgbText: 224 222 222;
+  --rgbPrimary: 220 62 62;
 
   font-family: Gotham, system-ui;
   background-color: rgb(var(--rgbBackground));
