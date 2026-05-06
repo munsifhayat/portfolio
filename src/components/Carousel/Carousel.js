@@ -79,11 +79,11 @@ export const Carousel = ({ width, height, images, placeholder, ...rest }) => {
     camera.current = new OrthographicCamera(...cameraOptions);
     scene.current = new Scene();
     renderer.current.setPixelRatio(2);
-    renderer.current.setClearColor(0x111111, 1.0);
+    renderer.current.setClearColor(0x2c2a2a, 1.0);
     renderer.current.setSize(width, height);
     renderer.current.domElement.style.width = '100%';
     renderer.current.domElement.style.height = 'auto';
-    scene.current.background = new Color(0x111111);
+    scene.current.background = new Color(0x2c2a2a);
     camera.current.position.z = 1;
 
     return () => {
